@@ -141,3 +141,24 @@ print("Hello, World!")
 
 * [User_experience_design]([https://en.wikipedia.org/wiki/User_experience_design](https://en.wikipedia.org/wiki/User_experience_design#User_research))
 * [https://gist.github.com/](https://gist.github.com/)
+
+
+## Ugrađeni YouTube video
+
+[![Video](https://img.youtube.com/vi/ZO5lV0gh5i4/hqdefault.jpg)](https://www.youtube.com/watch?v=ZO5lV0gh5i4)
+
+## Emoji oznake
+
+* 🎨 Kanvas
+* 🧠 Mozak
+* 🚀 Raketa
+
+## Napomena
+
+> **Napomena:** Ovaj README.md izrađen je u edukativne svrhe za kolegij ATP26 i koristi javno dostupne izvore poput Wikipedije.
+
+## Izvori
+
+* [https://en.wikipedia.org/wiki/User_experience_design](https://en.wikipedia.org/wiki/User_experience_design)
+* [https://gist.github.com/](https://gist.github.com/)
+* [https://www.pexels.com/](https://www.pexels.com/)
