@@ -104,9 +104,9 @@ Cilj procesa je kontinuirano poboljšavanje proizvoda na temelju povratnih infor
 
 ![Kodiranje na laptopu](https://www.pexels.com/photo/person-encoding-in-laptop-574071/)
 
-![Mesh](slike/mesh.jpeg)
+![Mesh](/slike/mesh.jpeg)
 
-![Universe](slike/universe.jpeg)
+![Universe](/slike/universe.jpeg)
 
 
 ## Popisi
