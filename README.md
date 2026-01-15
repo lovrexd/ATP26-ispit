@@ -98,3 +98,37 @@ Cilj procesa je kontinuirano poboljšavanje proizvoda na temelju povratnih infor
 >
 > — Sandra Kring
 
+## Slike
+
+## Popisi
+
+### Ne-numerički popis
+
+* UX Design
+* UI Design
+* Usability
+* Accessibility
+
+### Numerički popis
+
+1. Research
+2. Design
+3. Testing
+4. Iteration
+
+## Tablica podataka o projektu
+
+| Naziv projekta | Verzija | Autor       | Datum      |
+| -------------- | ------- | ----------- | ---------- |
+| ATP26 Ispit    | 1       | Lovre Ljoka | 2026-15-01 |
+
+## Primjer koda
+
+```python
+print("Hello, World!")
+```
+
+## Izvori
+
+* [User_experience_design]([https://en.wikipedia.org/wiki/User_experience_design](https://en.wikipedia.org/wiki/User_experience_design#User_research))
+* [https://gist.github.com/](https://gist.github.com/)
