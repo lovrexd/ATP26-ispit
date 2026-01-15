@@ -100,6 +100,16 @@ Cilj procesa je kontinuirano poboljšavanje proizvoda na temelju povratnih infor
 
 ## Slike
 
+![UX dizajn rad na laptopu](https://www.pexels.com/photo/person-using-a-laptop-4065877/)
+
+![Kodiranje na laptopu](https://www.pexels.com/photo/person-encoding-in-laptop-574071/)
+
+![Mesh](slike/mesh.jpg)
+
+![Universe](slike/universe.jpg)
+
+
+
 ## Popisi
 
 ### Ne-numerički popis
