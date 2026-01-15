@@ -1,3 +1,3 @@
 # ATP26-ispit
 
-Ovo je repozitorij za ispita iz ATP 2026
+Ovo je repozitorij za ispit iz ATP 2026
